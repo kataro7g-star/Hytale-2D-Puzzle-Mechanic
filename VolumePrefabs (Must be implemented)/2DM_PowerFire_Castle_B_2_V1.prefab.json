@@ -1,0 +1,724 @@
+{
+  "version": 8,
+  "blockIdVersion": 11,
+  "anchorX": 0,
+  "anchorY": 0,
+  "anchorZ": 0,
+  "blocks": [
+    {
+      "x": -4,
+      "y": 0,
+      "z": -7,
+      "name": "Build_Lightsource_Red",
+      "rotation": 5
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": -6,
+      "name": "Rock_Marble_Brick"
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": -6,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": -6,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": -6,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": -6,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -5,
+      "name": "Rock_Marble_Brick",
+      "rotation": 1
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": -5,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": -5,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": -5,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": -5,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": -5,
+      "name": "Furniture_Human_Ruins_Window",
+      "rotation": 1
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": -5,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 1,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 1,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 1,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 1,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": -5,
+      "name": "Build_Lightsource_Red"
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": -5,
+      "name": "Furniture_Human_Ruins_Platform",
+      "rotation": 1
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": -5,
+      "name": "Deco_Fire"
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": -5,
+      "name": "Empty"
+    },
+    {
+      "x": 1,
+      "y": 4,
+      "z": -5,
+      "name": "Empty"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "z": -5,
+      "name": "Empty"
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 1,
+      "name": "Build_Lightsource_Red",
+      "rotation": 4
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 4,
+      "name": "Build_Lightsource_Red",
+      "rotation": 4
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 5,
+      "name": "Build_Lightsource_Red"
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 5,
+      "name": "Furniture_Human_Ruins_Platform",
+      "rotation": 1
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "z": 5,
+      "name": "Deco_Fire"
+    },
+    {
+      "x": 4,
+      "y": 7,
+      "z": 5,
+      "name": "Empty"
+    },
+    {
+      "x": 4,
+      "y": 8,
+      "z": 5,
+      "name": "Empty"
+    },
+    {
+      "x": 4,
+      "y": 9,
+      "z": 5,
+      "name": "Empty"
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 4,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 4,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 4,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 4,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 4,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 4,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 5,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 5,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 5,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 5,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 5,
+      "name": "Rock_Slate_Brick"
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 5,
+      "name": "Rock_Slate_Brick"
+    }
+  ],
+  "fluids": [
+    {
+      "x": -4,
+      "y": 0,
+      "z": -7,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": -6,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -4,
+      "y": 2,
+      "z": -6,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -4,
+      "y": 3,
+      "z": -6,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -4,
+      "y": 4,
+      "z": -6,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -4,
+      "y": 5,
+      "z": -6,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -5,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": -5,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": -5,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": -5,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": -5,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": -5,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": -5,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": -5,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": -5,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": -5,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 1,
+      "y": 3,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 4,
+      "y": 4,
+      "z": 5,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "z": 5,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 4,
+      "y": 6,
+      "z": 5,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 4,
+      "z": 5,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 5,
+      "z": 5,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 6,
+      "z": 5,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 7,
+      "z": 5,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 8,
+      "z": 5,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 9,
+      "z": 5,
+      "name": "Empty",
+      "level": 0
+    }
+  ],
+  "entities": [
+    {
+      "Components": {
+        "Transform": {
+          "Position": {
+            "X": 1.5,
+            "Y": 2.4375,
+            "Z": -4.5
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          }
+        },
+        "TriggerVolume": {
+          "Shape": {
+            "Type": "Box",
+            "Min": {
+              "X": -0.5,
+              "Y": -0.5625,
+              "Z": -0.5
+            },
+            "Max": {
+              "X": 0.5,
+              "Y": 0.5625,
+              "Z": 0.5
+            }
+          },
+          "Effects": [
+            {
+              "Type": "Teleport",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "Position": {
+                "X": -1.0,
+                "Y": 8.0,
+                "Z": -10.0
+              },
+              "World": "",
+              "ResetVelocity": true,
+              "RelativeToEntity": false,
+              "RelativeToVolume": true,
+              "UseRotation": true,
+              "Rotation": {
+                "X": 90.0,
+                "Y": 0.0,
+                "Z": 0.0
+              }
+            },
+            {
+              "Type": "PlaySound",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "SoundEvent": "SFX_Sleep_Fail",
+              "Volume": 3.0,
+              "Pitch": 1.0
+            }
+          ],
+          "Conditions": [
+            {
+              "Type": "ItemCondition",
+              "Event": "ENTER",
+              "Item": "Plant_Coral_Model_Lime",
+              "Location": "Inventory",
+              "Quantity": 1,
+              "Consume": true
+            }
+          ],
+          "Enabled": true,
+          "TargetTypes": [
+            "Player"
+          ],
+          "Tags": {
+            "AirbornPowderFIre": "Empty"
+          },
+          "KeepLoaded": false,
+          "Color": {
+            "X": 0.8156862854957581,
+            "Y": 0.04313725605607033,
+            "Z": 0.04313725605607033
+          },
+          "PrefabIndex": 0
+        }
+      }
+    },
+    {
+      "Components": {
+        "Transform": {
+          "Position": {
+            "X": 4.5,
+            "Y": 6.4375,
+            "Z": 5.5
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          }
+        },
+        "TriggerVolume": {
+          "Shape": {
+            "Type": "Box",
+            "Min": {
+              "X": -0.5,
+              "Y": -0.5625,
+              "Z": -0.5
+            },
+            "Max": {
+              "X": 0.5,
+              "Y": 0.5625,
+              "Z": 0.5
+            }
+          },
+          "Effects": [
+            {
+              "Type": "Teleport",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "Position": {
+                "X": -4.0,
+                "Y": 4.0,
+                "Z": -20.0
+              },
+              "World": "",
+              "ResetVelocity": true,
+              "RelativeToEntity": false,
+              "RelativeToVolume": true,
+              "UseRotation": true,
+              "Rotation": {
+                "X": 90.0,
+                "Y": 0.0,
+                "Z": 0.0
+              }
+            },
+            {
+              "Type": "PlaySound",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "SoundEvent": "SFX_Sleep_Fail",
+              "Volume": 3.0,
+              "Pitch": 1.0
+            }
+          ],
+          "Conditions": [
+            {
+              "Type": "ItemCondition",
+              "Event": "ENTER",
+              "Item": "Plant_Coral_Model_Lime",
+              "Location": "Inventory",
+              "Quantity": 1,
+              "Consume": true
+            }
+          ],
+          "Enabled": true,
+          "TargetTypes": [
+            "Player"
+          ],
+          "Tags": {
+            "AirbornPowderFIre": "Empty"
+          },
+          "KeepLoaded": false,
+          "Color": {
+            "X": 0.8156862854957581,
+            "Y": 0.04313725605607033,
+            "Z": 0.04313725605607033
+          },
+          "PrefabIndex": 1
+        }
+      }
+    }
+  ]
+}

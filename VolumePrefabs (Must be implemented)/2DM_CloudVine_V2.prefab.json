@@ -1,0 +1,506 @@
+{
+  "version": 8,
+  "blockIdVersion": 11,
+  "anchorX": 0,
+  "anchorY": 0,
+  "anchorZ": 0,
+  "blocks": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "name": "Metal_Copper"
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "support": 15
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "filler": 1024
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "support": 15
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "filler": 1024
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "support": 15
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "filler": 1024
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "support": 15
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "filler": 1024
+    },
+    {
+      "x": 0,
+      "y": 9,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "support": 15
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "filler": 1024
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "support": 15
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "filler": 1024
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "support": 15
+    },
+    {
+      "x": 0,
+      "y": 14,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "filler": 1024
+    },
+    {
+      "x": 0,
+      "y": 15,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "support": 15
+    },
+    {
+      "x": 0,
+      "y": 16,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "filler": 1024
+    },
+    {
+      "x": 0,
+      "y": 17,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "support": 15
+    },
+    {
+      "x": 0,
+      "y": 18,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "filler": 1024
+    },
+    {
+      "x": 0,
+      "y": 19,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "support": 15
+    },
+    {
+      "x": 0,
+      "y": 20,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "filler": 1024
+    },
+    {
+      "x": 0,
+      "y": 21,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "support": 15
+    },
+    {
+      "x": 0,
+      "y": 22,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "filler": 1024
+    },
+    {
+      "x": 0,
+      "y": 23,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "support": 15
+    },
+    {
+      "x": 0,
+      "y": 24,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "filler": 1024
+    },
+    {
+      "x": 0,
+      "y": 25,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "support": 15
+    },
+    {
+      "x": 0,
+      "y": 26,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "filler": 1024
+    },
+    {
+      "x": 0,
+      "y": 27,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "support": 15
+    },
+    {
+      "x": 0,
+      "y": 28,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "filler": 1024
+    },
+    {
+      "x": 0,
+      "y": 29,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "support": 15
+    },
+    {
+      "x": 0,
+      "y": 30,
+      "z": 0,
+      "name": "Plant_Vine_Green_Hanging",
+      "filler": 1024
+    }
+  ],
+  "fluids": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 3,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 5,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 6,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 7,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 8,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 9,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 10,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 12,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 13,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 14,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 15,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 16,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 17,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 18,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 19,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 20,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 21,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 22,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 23,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 24,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 25,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 26,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 27,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 28,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 29,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 30,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    }
+  ],
+  "entities": [
+    {
+      "Components": {
+        "Transform": {
+          "Position": {
+            "X": 0.5,
+            "Y": 15.0,
+            "Z": 0.5
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          }
+        },
+        "TriggerVolume": {
+          "Shape": {
+            "Type": "Box",
+            "Min": {
+              "X": -0.5,
+              "Y": -14.0,
+              "Z": -0.5
+            },
+            "Max": {
+              "X": 0.5,
+              "Y": 14.0,
+              "Z": 0.5
+            }
+          },
+          "Effects": [
+            {
+              "Type": "SetVelocity",
+              "Event": "TICK",
+              "Interval": 0.05000000074505806,
+              "Delay": 0.0,
+              "Velocity": {
+                "X": 0.0,
+                "Y": 5.0,
+                "Z": 0.0
+              },
+              "Additive": false,
+              "RelativeMode": "Absolute"
+            }
+          ],
+          "Enabled": true,
+          "TargetTypes": [
+            "Player"
+          ],
+          "Tags": {
+            "CloudVine": "Empty"
+          },
+          "KeepLoaded": false,
+          "Color": {
+            "X": 0.33725491166114807,
+            "Y": 0.800000011920929,
+            "Z": 0.0
+          },
+          "PrefabIndex": 0
+        }
+      }
+    }
+  ]
+}

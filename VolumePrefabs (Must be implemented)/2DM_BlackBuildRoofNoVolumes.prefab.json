@@ -1,0 +1,1785 @@
+{
+  "version": 8,
+  "blockIdVersion": 11,
+  "anchorX": 0,
+  "anchorY": 0,
+  "anchorZ": 0,
+  "blocks": [
+    {
+      "x": -7,
+      "y": 0,
+      "z": -3,
+      "name": "Build_Black_Roof_Flat"
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": -2,
+      "name": "Build_Black_Roof_Flat"
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": -1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 0,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 4,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": -3,
+      "name": "Build_Black_Roof_Flat"
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": -2,
+      "name": "Build_Black_Roof_Flat"
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": -1,
+      "name": "Build_Black_Roof_Flat"
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 0,
+      "name": "Build_Black_Roof_Flat"
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 2
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 4,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": -3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": -2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": -1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 0,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 4,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": -3,
+      "name": "Build_Black_Roof_Flat"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": -2,
+      "name": "Build_Black_Roof_Flat"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": -1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 0,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 4,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": -3,
+      "name": "Build_Black_Roof_Flat"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": -2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": -1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 0,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 4,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 2
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -3,
+      "name": "Build_Black_Roof_Flat"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 4,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 2
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": -3,
+      "name": "Build_Black_Roof_Flat"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": -2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": -1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 4,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 2
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -3,
+      "name": "Build_Black_Roof_Flat"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 2
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": -3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": -2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": -1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 4,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 2
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": -3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": -2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": -1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 4,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 2
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -3,
+      "name": "Build_Black_Roof_Flat"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 0,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 4,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 2
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": -3,
+      "name": "Build_Black_Roof_Flat"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": -2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": -1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 4,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 2
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": -3,
+      "name": "Build_Black_Roof_Flat"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": -2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": -1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 0,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 4,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 2
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": -3,
+      "name": "Build_Black_Roof_Flat"
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": -2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": -1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 0,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 1
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 2
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 4,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 2
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": -3,
+      "name": "Build_Black_Roof_Flat"
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": -2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": -1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": 0,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": 1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 2
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": 2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 2
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": 3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": 4,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 2
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": -3,
+      "name": "Build_Black_Roof_Flat"
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": -2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": -1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": 0,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": 1,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": 2,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": 3,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 3
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": 4,
+      "name": "Build_Black_Roof_Flat",
+      "rotation": 2
+    }
+  ],
+  "fluids": [
+    {
+      "x": -7,
+      "y": 0,
+      "z": -3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": -2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": -1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": -3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": -2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": -1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": -3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": -2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": -1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": -3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": -2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": -1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": -3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": -2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": -1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": -3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": -2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": -1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": -3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": -2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": -1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": -3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": -2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": -1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": -3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": -2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": -1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": -3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": -2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": -1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": -3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": -2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": -1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": -3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": -2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": -1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": 2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": 3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": -3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": -2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": -1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": 2,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": 3,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 8,
+      "y": 0,
+      "z": 4,
+      "name": "Empty",
+      "level": 0
+    }
+  ]
+}

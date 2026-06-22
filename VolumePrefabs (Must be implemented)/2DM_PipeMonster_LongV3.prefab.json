@@ -1,0 +1,493 @@
+{
+  "version": 8,
+  "blockIdVersion": 11,
+  "anchorX": 0,
+  "anchorY": 0,
+  "anchorZ": 0,
+  "blocks": [
+    {
+      "x": -9,
+      "y": 1,
+      "z": -1,
+      "name": "Survival_Trap_Spike_Iron",
+      "rotation": 6
+    },
+    {
+      "x": -9,
+      "y": 1,
+      "z": 0,
+      "name": "Soil_Seaweed_Block"
+    },
+    {
+      "x": -9,
+      "y": 2,
+      "z": 0,
+      "name": "Survival_Trap_Spike_Iron"
+    },
+    {
+      "x": -9,
+      "y": 1,
+      "z": 1,
+      "name": "Survival_Trap_Spike_Iron",
+      "rotation": 4
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Greenwood_Beam",
+      "rotation": 5
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Greenwood_Beam",
+      "rotation": 5
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Greenwood_Beam",
+      "rotation": 5
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Greenwood_Beam",
+      "rotation": 5
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Greenwood_Beam",
+      "rotation": 5
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Greenwood_Beam",
+      "rotation": 5
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Greenwood_Beam",
+      "rotation": 5
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Greenwood_Beam",
+      "rotation": 5
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Greenwood_Beam",
+      "rotation": 5
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Greenwood_Beam",
+      "rotation": 5
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Greenwood_Beam",
+      "rotation": 5
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Greenwood_Beam",
+      "rotation": 5
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Greenwood_Beam",
+      "rotation": 5
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Greenwood_Beam",
+      "rotation": 5
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Greenwood_Beam",
+      "rotation": 5
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": 0,
+      "name": "Empty"
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Greenwood_Beam",
+      "rotation": 5
+    },
+    {
+      "x": 8,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Greenwood_Beam",
+      "rotation": 5
+    },
+    {
+      "x": 9,
+      "y": 1,
+      "z": 0,
+      "name": "Wood_Greenwood_Beam",
+      "rotation": 5
+    }
+  ],
+  "fluids": [
+    {
+      "x": -9,
+      "y": 1,
+      "z": -1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -9,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -9,
+      "y": 2,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -9,
+      "y": 1,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -8,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -7,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -6,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -5,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -4,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -3,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -2,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -1,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 5,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 6,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 8,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 9,
+      "y": 1,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    }
+  ],
+  "entities": [
+    {
+      "Components": {
+        "Transform": {
+          "Position": {
+            "X": -8.5,
+            "Y": 1.4375,
+            "Z": 1.5
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          }
+        },
+        "TriggerVolume": {
+          "Shape": {
+            "Type": "Box",
+            "Min": {
+              "X": -0.5000001192092838,
+              "Y": -0.5625,
+              "Z": -0.5000001192092838
+            },
+            "Max": {
+              "X": 0.5000001192092838,
+              "Y": 0.5625,
+              "Z": 0.5000001192092838
+            }
+          },
+          "Effects": [
+            {
+              "Type": "Teleport",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "Position": {
+                "X": 19.0,
+                "Y": 6.0,
+                "Z": 3.0
+              },
+              "World": "",
+              "ResetVelocity": true,
+              "RelativeToEntity": false,
+              "RelativeToVolume": true,
+              "UseRotation": true,
+              "Rotation": {
+                "X": 90.0,
+                "Y": 0.0,
+                "Z": 0.0
+              }
+            },
+            {
+              "Type": "PlaySound",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "SoundEvent": "SFX_Sleep_Fail",
+              "Volume": 3.0,
+              "Pitch": 1.0
+            },
+            {
+              "Type": "SendMessage",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "Message": "?"
+            }
+          ],
+          "Enabled": true,
+          "TargetTypes": [
+            "Player"
+          ],
+          "Tags": {
+            "PipeMonsterHead_2": "Empty"
+          },
+          "KeepLoaded": false,
+          "Color": {
+            "X": 0.8156862854957581,
+            "Y": 0.04313725605607033,
+            "Z": 0.04313725605607033
+          },
+          "PrefabIndex": 0
+        }
+      }
+    },
+    {
+      "Components": {
+        "Transform": {
+          "Position": {
+            "X": -8.5,
+            "Y": 1.4375,
+            "Z": -0.5
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          }
+        },
+        "TriggerVolume": {
+          "Shape": {
+            "Type": "Box",
+            "Min": {
+              "X": -0.500000119209298,
+              "Y": -0.5625,
+              "Z": -0.5000001788139286
+            },
+            "Max": {
+              "X": 0.500000119209298,
+              "Y": 0.5625,
+              "Z": 0.5000001788139286
+            }
+          },
+          "Effects": [
+            {
+              "Type": "PlaySound",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "SoundEvent": "SFX_Sleep_Fail",
+              "Volume": 3.0,
+              "Pitch": 1.0
+            },
+            {
+              "Type": "Teleport",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "Position": {
+                "X": 19.0,
+                "Y": 6.0,
+                "Z": 5.0
+              },
+              "World": "",
+              "ResetVelocity": true,
+              "RelativeToEntity": false,
+              "RelativeToVolume": true,
+              "UseRotation": true,
+              "Rotation": {
+                "X": 90.0,
+                "Y": 0.0,
+                "Z": 0.0
+              }
+            },
+            {
+              "Type": "SendMessage",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "Message": "?"
+            }
+          ],
+          "Enabled": true,
+          "TargetTypes": [
+            "Player"
+          ],
+          "Tags": {
+            "PipeMonsterHead_2": "Empty"
+          },
+          "KeepLoaded": false,
+          "Color": {
+            "X": 0.8156862854957581,
+            "Y": 0.04313725605607033,
+            "Z": 0.04313725605607033
+          },
+          "PrefabIndex": 1
+        }
+      }
+    }
+  ]
+}

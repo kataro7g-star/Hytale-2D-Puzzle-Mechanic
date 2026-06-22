@@ -1,0 +1,1412 @@
+{
+  "version": 8,
+  "blockIdVersion": 11,
+  "anchorX": 0,
+  "anchorY": 0,
+  "anchorZ": 0,
+  "blocks": [
+    {
+      "x": -4,
+      "y": 0,
+      "z": -8,
+      "name": "Rock_Marble_Brick"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": -7,
+      "name": "Build_Lightsource_YellowLight",
+      "rotation": 4
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -6,
+      "name": "Build_Lightsource_YellowLight",
+      "rotation": 4
+    }
+  ],
+  "fluids": [
+    {
+      "x": -4,
+      "y": 0,
+      "z": -8,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": -7,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -6,
+      "name": "Empty",
+      "level": 0
+    }
+  ],
+  "entities": [
+    {
+      "Components": {
+        "Transform": {
+          "Position": {
+            "X": -3.5,
+            "Y": 2.0,
+            "Z": -7.5
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          }
+        },
+        "TriggerVolume": {
+          "Shape": {
+            "Type": "Box",
+            "Min": {
+              "X": -0.5,
+              "Y": -1.0,
+              "Z": -0.5
+            },
+            "Max": {
+              "X": 0.5,
+              "Y": 1.0,
+              "Z": 0.5
+            }
+          },
+          "Effects": [
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 0.10000000149011612,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 15.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 30.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 45.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 60.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 75.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 90.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 105.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 120.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 135.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 150.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 165.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 180.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 1.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 16.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 31.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 46.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 61.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 76.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 91.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 106.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 121.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 136.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 151.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 166.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 181.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 2.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DisableVolume",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "MatchKey": "StartFireBalls",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "EnableVolume",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 185.0,
+              "MatchKey": "StartFireBalls",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            }
+          ],
+          "Enabled": true,
+          "TargetTypes": [
+            "Player"
+          ],
+          "Tags": {
+            "StartFireBalls": "Empty"
+          },
+          "KeepLoaded": false,
+          "PrefabIndex": 0
+        }
+      }
+    },
+    {
+      "Components": {
+        "Transform": {
+          "Position": {
+            "X": -3.5,
+            "Y": 1.5,
+            "Z": -7.5
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          }
+        },
+        "TriggerVolume": {
+          "Shape": {
+            "Type": "Box",
+            "Min": {
+              "X": -0.5,
+              "Y": -0.5,
+              "Z": -0.5
+            },
+            "Max": {
+              "X": 0.5,
+              "Y": 0.5,
+              "Z": 0.5
+            }
+          },
+          "Effects": [
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 5.0,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_Castle_A_1_V3",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 7.199999809265137,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_Castle_A_1_V3",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 5.199999809265137,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_Castle_A_2_V1",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 7.0,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_Castle_A_2_V1",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 5.400000095367432,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_Castle_A_3_V1",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 6.800000190734863,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_Castle_A_3_V1",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 5.699999809265137,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_Castle_A_4_V1",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 6.5,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_Castle_A_4_V1",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 6.0,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_Castle_A_5_V1",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 7.400000095367432,
+              "PrefabList": "",
+              "Prefab": "2D_PowerFire_Castle_ZeroStateV2",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 11.0,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_B_1_V1",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 13.0,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_B_1_V1",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 11.199999809265137,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_Castle_B_2_V1",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 12.800000190734863,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_Castle_B_2_V1",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 11.399999618530273,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_Castle_B_3_V1",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 12.600000381469727,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_Castle_B_3_V1",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 11.699999809265137,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_Castle_B_4_V1",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 12.300000190734863,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_Castle_B_4_V1",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 12.0,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_Castle_B_5_V1",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "PastePrefab",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 13.199999809265137,
+              "PrefabList": "",
+              "Prefab": "2DM_PowerFire_Castle_ZeroState",
+              "Position": {
+                "X": 6.0,
+                "Y": -1.0,
+                "Z": 11.0
+              },
+              "AtVolumeOrigin": true,
+              "ShowParticles": false
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 5.300000190734863,
+              "MatchKey": "AirbornPowderFIre",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 5.599999904632568,
+              "MatchKey": "AirbornPowderFIre",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 5.900000095367432,
+              "MatchKey": "AirbornPowderFIre",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 6.400000095367432,
+              "MatchKey": "AirbornPowderFIre",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 6.699999809265137,
+              "MatchKey": "AirbornPowderFIre",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 6.900000095367432,
+              "MatchKey": "AirbornPowderFIre",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 7.099999904632568,
+              "MatchKey": "AirbornPowderFIre",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 7.5,
+              "MatchKey": "AirbornPowderFIre",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 11.100000381469727,
+              "MatchKey": "AirbornPowderFIre",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 11.300000190734863,
+              "MatchKey": "AirbornPowderFIre",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 11.600000381469727,
+              "MatchKey": "AirbornPowderFIre",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 11.899999618530273,
+              "MatchKey": "AirbornPowderFIre",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 12.199999809265137,
+              "MatchKey": "AirbornPowderFIre",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 12.5,
+              "MatchKey": "AirbornPowderFIre",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 12.699999809265137,
+              "MatchKey": "AirbornPowderFIre",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 12.899999618530273,
+              "MatchKey": "AirbornPowderFIre",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 13.300000190734863,
+              "MatchKey": "AirbornPowderFIre",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 13.199999809265137,
+              "MatchKey": "PipeFireFirstPipe",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 13.199999809265137,
+              "MatchKey": "FireFromSecondPipe",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            }
+          ],
+          "Enabled": true,
+          "TargetTypes": [
+            "Player"
+          ],
+          "Tags": {
+            "FireBallAnimation": "Empty"
+          },
+          "KeepLoaded": false,
+          "PrefabIndex": 1
+        }
+      }
+    },
+    {
+      "Components": {
+        "Transform": {
+          "Position": {
+            "X": 3.5,
+            "Y": 7.0,
+            "Z": 7.5
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          }
+        },
+        "TriggerVolume": {
+          "Shape": {
+            "Type": "Box",
+            "Min": {
+              "X": -0.5,
+              "Y": -1.0,
+              "Z": -0.5
+            },
+            "Max": {
+              "X": 0.5,
+              "Y": 1.0,
+              "Z": 0.5
+            }
+          },
+          "Effects": [
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 0.10000000149011612,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 15.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 30.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 45.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 60.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 75.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 90.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 105.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 120.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 135.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 150.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 165.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 180.0,
+              "Operation": "Set",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 1.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 16.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 31.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 46.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 61.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 76.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 91.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 106.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 121.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 136.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 151.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 166.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "ModifyTags",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 181.0,
+              "Operation": "Remove",
+              "TagKey": "GiveHotWave",
+              "TagValue": "Empty",
+              "MatchKey": "FireBallAnimation",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "DisableVolume",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "MatchKey": "StartFireBalls",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            },
+            {
+              "Type": "EnableVolume",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 185.0,
+              "MatchKey": "StartFireBalls",
+              "MatchValue": "",
+              "Radius": 25.0,
+              "Center": "Volume"
+            }
+          ],
+          "Enabled": true,
+          "TargetTypes": [
+            "Player"
+          ],
+          "Tags": {
+            "StartFireBalls": "Empty"
+          },
+          "KeepLoaded": false,
+          "PrefabIndex": 2
+        }
+      }
+    }
+  ]
+}
